@@ -9,7 +9,7 @@
 
 ## 👩‍💻 Sobre mim
 - 📚 Estudando programação e tecnologia  
-- 🐍 Conhecimento em **Python**  
+- 🐍 Conhecimento em **Python voltado para Análise de Dados**  
 - 📊 Conhecimento em **Excel** e **Power BI**  
 - 📝 Conhecimento em **Word**  
 - 🎬 Gosto de **filmes de fantasia**  
